@@ -1,0 +1,11 @@
+streamlit
+google-generativeai
+python-dotenv
+streamlit-authenticator
+langchain
+langchain-google-genai
+langchain-community
+langchain-core
+tavily-python
+faiss-cpu
+pypdf
